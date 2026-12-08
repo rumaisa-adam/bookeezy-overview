@@ -10,4 +10,4 @@ A booking and business management web application built for South African servic
 - **Automated Delivery:** GitHub Actions workflow builds the Angular app and publishes the .NET API automatically on pushes to the active branch.
 - **Key Workflows:** Service providers manage availability and shareable booking links, track bookings and expenses, and use the AI concierge for operational guidance.
 
-> **Repository Note:** The production source code is private while BookEezy is actively operating and onboarding users. Architecture details and live walkthroughs are available upon request.
+> **Repository Note:** The production source code is private while BookEezy is actively operating and onboarding users. Architecture details are available upon request.
